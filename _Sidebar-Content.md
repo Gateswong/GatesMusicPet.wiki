@@ -1,1 +1,1 @@
-[Introduction](wiki)
+[Introduction](https://github.com/Gateswong/GatesMusicPet/wiki)
